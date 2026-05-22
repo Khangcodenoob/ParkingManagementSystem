@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var k = "pms-theme-preference";
+          var v = (localStorage.getItem(k) || "").trim().toLowerCase();
+          var dark = false;
+          if (v === "dark") dark = true;
+          else if (v === "light") dark = false;
+          else
+            dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var root = document.documentElement;
+          root.setAttribute("data-theme", dark ? "dark" : "light");
+          root.classList.remove("dark");
+          root.style.colorScheme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bãi Đỗ Thông Minh — hệ thống quản lý bãi đỗ xe, vé gửi xe, thanh toán và báo cáo."
+    />
+    <title>Bãi Đỗ Thông Minh | Quản lý bãi đỗ xe</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

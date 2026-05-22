@@ -1,0 +1,14 @@
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\bin\Debug\net8.0\ParkingManagement.Client.Runner.exe
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\bin\Debug\net8.0\ParkingManagement.Client.Runner.deps.json
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\bin\Debug\net8.0\ParkingManagement.Client.Runner.runtimeconfig.json
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\bin\Debug\net8.0\ParkingManagement.Client.Runner.dll
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\bin\Debug\net8.0\ParkingManagement.Client.Runner.pdb
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.GeneratedMSBuildEditorConfig.editorconfig
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.AssemblyInfoInputs.cache
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.AssemblyInfo.cs
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.csproj.CoreCompileInputs.cache
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.dll
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\refint\ParkingManagement.Client.Runner.dll
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.pdb
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ParkingManagement.Client.Runner.genruntimeconfig.cache
+G:\ParkingManagementSystem\ParkingManagementSystem\tools\ParkingManagement.Client.Runner\obj\Debug\net8.0\ref\ParkingManagement.Client.Runner.dll
